@@ -2,7 +2,7 @@ import '../App.css'
 import Baner from './Baner.jsx'
 const games = [
     { id: 1, game: "GTA 5", rating: "5.0", price: 17, photo: "https://avatars.mds.yandex.net/get-mpic/20265645/2a0000019dbb314aebd51c5f66feb7054e83/orig"},
-    { id: 2, game: "GTA 6 ULTIMATE", rating: "4.3", price: 120, photo:"https://upload.wikimedia.org/wikipedia/ru/c/cd/%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0_Grand_Theft_Auto_VI.png?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original"},
+    { id: 2, game: "GTA 6 ULTIMATE", rating: "4.3", price: 120, photo:"https://avatars.mds.yandex.net/i?id=53db785d7cf20b9fe93f5fe99cab96a165be1b02-9066083-images-thumbs&n=13"},
     { id: 3, game: "FC26", rating: "4.0", price: 29, photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQeyMWPIxd1srJuKE5n_Y1mplBLWNXZqok81_TH1oThQ&s=10"},
     { id: 4, game: "F27", rating: "4.6", price: 59, photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQReH_mDCUQAdNNtUM4zFpCRmDeInuB9-ggZWxMZtkWxQ&s"},
     { id: 5, game: "Mortal Kombat X", rating: "4.7", price: 7, photo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfN2BL92nxIOrRR19WV-qZGCHJ1AtR_l4pf144cwvFDQ&s=10"},
