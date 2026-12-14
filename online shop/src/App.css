@@ -107,7 +107,7 @@
 .text-baner{
   display: flex;
   position: relative;
-  color: #ffffff;
+  color: #1856db;
   justify-content: flex-start;
   flex-direction: column;
 }
