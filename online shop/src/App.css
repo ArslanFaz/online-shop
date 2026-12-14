@@ -1,0 +1,127 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+  color: black;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.header2 {
+  display: flex;
+  justify-content: space-around;
+  width: 200px;
+
+}
+
+.about_us {
+  display: flex;
+  justify-content: left;
+  flex-direction: column;
+  margin: 15px;
+  background-color: rgb(188, 235, 236);
+  border-radius: 15px;
+  text-align: left;
+  padding: 5px;
+  border: 2px solid blue;
+}
+
+.contacts h1
+.about_us h1 {
+  display: flex;
+  justify-content: left;
+}
+
+.contacts-name {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  text-align: left;
+  margin: 50px;
+  
+}
+
+.games {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.card img {
+  width: 300px;       
+  max-width: 300px;
+  height: 200px;  
+}
+
+.star img{
+  width: 15px;       
+  max-width: 15px;
+  height: 15px;  
+}
+
+.star {
+  display: flex;
+  flex-direction: row;
+}
+
+.card button {
+  display: flex;
+  justify-content: start;
+  height: 50px;
+  width: 300px;
+  display: inline-flex;
+  align-items: center;     
+  justify-content: center; 
+  text-align: center;
+  border: 2px solid;
+  border-radius: 10px;
+  background-color: rgb(44, 114, 245);
+}
+
+.priceandrating p {
+  text-align: left;
+  font-size: 24px;
+}
+
+.baner {
+  display: flex;
+  position: relative;
+  align-items: center;
+  overflow: hidden;
+  min-height: 240px;
+  
+
+}
+
+.baner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0,5;
+
+}
+.text-baner{
+  display: flex;
+  position: relative;
+  color: #ffffff;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.baner h2 {
+  color: #ffffff;
+}
+
+.baton {
+  background-color: rgb(44, 114, 245);
+  border: #000000 2px solid;
+  border-radius: 10px;
+}
+
+.catalog {
+  color: white;
+}
