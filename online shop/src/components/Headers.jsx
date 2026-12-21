@@ -8,12 +8,12 @@ function Headers() {
     <>
     <div className="header">
         <div className="logo">
-         <Link href="">wasd</Link>
+         <Link href="" style={{color:'white'}}>wasd</Link>
         </div>
         <div className="header2">
-            <Link to=" " > каталог</Link>
-            <Link  to="/about_us" >о наc</Link>
-            <Link  to="/contacts" >конткаты</Link>
+            <Link to=" "  style={{color:'white'}}> каталог</Link>
+            <Link  to="/about_us" style={{color:'white'}}>о наc</Link>
+            <Link  to="/contacts" style={{color:'white'}}>конткаты</Link>
         </div>
     </div>
     </>

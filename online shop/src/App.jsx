@@ -4,6 +4,8 @@ import Headers from './components/Headers.jsx'
 import Home from './pages/Home.jsx'
 import About_us from './pages/About.jsx'
 import Contacs from './pages/Contacs.jsx'
+import Footer from './components/Footer.jsx'  
+
 
 function App() {
 
@@ -18,6 +20,7 @@ function App() {
           <Route path="/contacts" element={<Contacs />}/>
         </Routes>
       </div>
+      <Footer/>
     </BrowserRouter>
    </>
   )

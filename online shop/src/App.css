@@ -15,7 +15,6 @@
   width: 200px;
 
 }
-
 .about_us {
   display: flex;
   justify-content: left;
@@ -66,18 +65,33 @@
   flex-direction: row;
 }
 
+
 .card button {
-  display: flex;
-  justify-content: start;
+  /* Базовые параметры */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  /* Твои размеры */
   height: 50px;
   width: 300px;
-  display: inline-flex;
-  align-items: center;     
-  justify-content: center; 
-  text-align: center;
-  border: 2px solid;
-  border-radius: 10px;
-  background-color: rgb(193, 215, 255);
+
+  /* Шрифт как у Apple */
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+               "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.2px;
+
+  /* Цвета и фон (фирменный стиль Apple) */
+  color: #fff;
+  background: linear-gradient(180deg, #3aa0ff 0%, #0071e3 100%);
+
+  /* Границы и скругления */
+  border: none;                 /* у Apple кнопок нет обычной рамки */
+  border-radius: 980px;
+
 }
 
 .priceandrating p {
@@ -124,4 +138,21 @@
 
 .catalog {
   color: white;
+}
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px;
+  color: black;
+  background-color: #1856db;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  text-align: left;
+  margin: 50px;
 }
