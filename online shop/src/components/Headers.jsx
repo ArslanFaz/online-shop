@@ -14,6 +14,7 @@ function Headers() {
             <Link to=" "  style={{color:'white'}}> каталог</Link>
             <Link  to="/about_us" style={{color:'white'}}>о наc</Link>
             <Link  to="/contacts" style={{color:'white'}}>конткаты</Link>
+            <Link  to="/basket" style={{color:'white'}}>корзина</Link>            
         </div>
     </div>
     </>
