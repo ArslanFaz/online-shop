@@ -182,3 +182,20 @@
 .baner p {
   color: #fff;
 }
+
+.items h5 {
+  color: #fff;
+}
+
+.basketCard {
+  display: flex;
+  justify-content: space-around;
+}
+
+.basketCard img {
+  max-width: 100px;
+}
+
+.basketCard p {
+  color: #fff;
+}
