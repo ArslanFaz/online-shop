@@ -17,18 +17,15 @@ function Catalog ({addToCard}) {
     return (
             <div className="catalog">
                    <Baner/>
-            {/* Ссылка с баннера ведёт к общему заголовку каталога. */}
-            <h2 id="catalog">Каталог</h2>
+            <h2 >Каталог</h2>
                 <div className="games">
         
 
                     {games.map ((game) => (
-                        /* По id React различает карточки игр. */
-                        <div className="card" key={game.id}>
+                        <div className="card" id='catalog'>
 
                             <h3>{game.game}</h3>
-                            {/* Стили обложки не должны менять размер звезды. */}
-                            <img className="cover" src={game.photo} alt="" />
+                            <img src={game.photo} alt="" />
                             <div className='priceandrating'>
                                 <p>{game.price}$</p>
 
