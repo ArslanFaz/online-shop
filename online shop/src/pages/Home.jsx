@@ -1,10 +1,10 @@
 import Catalog from '../components/Catalog1.jsx';
 
-function Home() {
+function Home({addToCard}) {
 
   return (
     <>
-    <Catalog/>
+    <Catalog addToCard={addToCard}/>
           </>
   )
 }

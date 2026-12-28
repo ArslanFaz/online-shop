@@ -12,17 +12,25 @@ import Basket from './components/Basket.jsx'
 
 function App() {
 
-const [cart, setCart] = useState([]);
+const [card, setCard] = useState([]);
+function addToCard(product) {
+  setCard([...card, product])
+}
+
+function deletecard(index) {
+  setCard(card.filter((_, i) => i !== index))
+}
+
   return (
     <>
     <BrowserRouter>
-      <Headers/>
+      <Headers count={card.length}/>
       <div>
         <Routes>
-          <Route path="/" element={<Home />}/>
+          <Route path="/" element={<Home addToCard={addToCard}/>}/>
           <Route path="/about_us" element={<About_us />}/>
           <Route path="/contacts" element={<Contacs />}/>
-          <Route path="/basket" element={<Basket />}/>
+          <Route path="/basket" element={<Basket card={card} deletecard={deletecard}/>}/>
         </Routes>
       </div>
       <Footer/>

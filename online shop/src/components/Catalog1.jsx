@@ -12,7 +12,7 @@ const games = [
     { id: 9, game: "RDR2", rating: "4.9", price: 30, photo: "https://i.playground.ru/e/HBGmxIGjXn0DoBT1ujqOlA.jpeg"},
 ]
 
-function Catalog () {
+function Catalog ({addToCard}) {
 
     return (
             <div className="catalog">
@@ -35,7 +35,7 @@ function Catalog () {
                                 </div>
 
                                 
-                                    <button>В корзину</button>
+                                    <button onClick={() => addToCard(game)}>В корзину</button>
                          
                             </div>  
 

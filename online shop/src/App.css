@@ -214,7 +214,11 @@
 .header {
   background-color: #18181b;
   padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
+
 
 .header-inner {
   max-width: 960px;

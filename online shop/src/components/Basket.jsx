@@ -1,6 +1,6 @@
 import '../App.css'
 
-function Basket() {
+function Basket({card, deletecard}) {
 
     return(
     <>
@@ -9,16 +9,16 @@ function Basket() {
         <h5>Корзина</h5>  
       </div>  
 
-      <div className='basketCard'>
-
+ 
+      {card.map ((game, index) => (
+  <div className='basketCard' key={index}>
         <div>
-        <p>RDR2</p>
-        <img src="https://i.playground.ru/e/HBGmxIGjXn0DoBT1ujqOlA.jpeg" alt="" />
+        <p>Игра:{game.game}</p>
+        <img src={game.photo} alt="" />
         </div>
         
-        <button>Удалить</button>
-      </div>
-
+        <button onClick={() => deletecard(index)}>Удалить</button>
+      </div>))}
 
 
     </div>
